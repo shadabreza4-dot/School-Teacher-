@@ -1,0 +1,6 @@
+{
+  "name": "Baisi Teacher Connect",
+  "description": "Teacher recruitment platform connecting private schools and qualified teachers across Purnia district, Bihar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

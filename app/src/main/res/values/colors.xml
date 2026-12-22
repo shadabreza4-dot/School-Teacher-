@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="navy_primary">#FF0D2447</color>
+    <color name="navy_dark">#FF081831</color>
+    <color name="sky_accent">#FF1E96E5</color>
+    <color name="sky_soft">#FFE3F3FD</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="surface_ice">#FFF4F8FC</color>
+</resources>
